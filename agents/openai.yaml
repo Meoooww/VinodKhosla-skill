@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vinod Khosla Perspective"
+  short_description: "Moonshot, AI, and venture risk lens"
+  default_prompt: "Use $vinod-khosla-perspective to evaluate this startup, market, or moonshot idea."
